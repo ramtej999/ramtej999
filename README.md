@@ -9,7 +9,7 @@ Currently exploring the intersection of **LLMs, backend engineering, APIs, and s
 
 ## 🚀 About Me
 
-- 🎓 Third-year B.Tech student in Computer Science & Engineering (AI & ML)
+- 🎓 Final-year B.Tech student in Computer Science & Engineering (AI & ML)
 - 🧠 Passionate about GenAI, automation, backend systems, and AI-powered developer tools
 - ⚡ Strong interest in startups, product engineering, and shipping real-world solutions
 - 🔨 Actively building projects using Python, APIs, LLMs, React, and AI workflows
@@ -90,7 +90,6 @@ LLM-powered automation system that extracts, translates (JP → EN), and summari
 # 🤝 Let's Connect
 
 - 💼 LinkedIn: www.linkedin.com/in/ramtej-maturi
-- 📫 Email: ramtejmaturi2005@gmail.com
 ---
 
 > “Build. Ship. Learn. Repeat.” ⚡
